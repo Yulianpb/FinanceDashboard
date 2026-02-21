@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Finance Dashboard</h1>
+
+        <div class="charts">
+            <div class="chart-box">
+                <h3>Ingresos vs Gastos</h3>
+                <canvas id="balanceChart"></canvas>
+            </div>
+
+            <div class="chart-box">
+                <h3>Gastos por Categoría</h3>
+                <canvas id="expenseChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
